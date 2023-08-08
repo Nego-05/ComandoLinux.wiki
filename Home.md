@@ -2,7 +2,7 @@ Welcome to the ComandoLinux wiki!
 
 # Lista de Comandos Linux
 
-`1Navegar entre pastas (entrar, sair, voltar); Comando CD `
+`Navegar entre pastas (entrar, sair, voltar); Comando CD `
 
 `Criar pastas; Comando MKDIR `
 
